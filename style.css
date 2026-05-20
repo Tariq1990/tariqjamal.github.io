@@ -92,6 +92,7 @@ a:focus-visible,
   min-height: 92vh;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 
 .hero-content {
@@ -101,10 +102,9 @@ a:focus-visible,
 }
 
 .hero-profile {
-  margin: 1.5rem 0 0;
-  display: flex;
-  justify-content: flex-end;
-  width: 100%;
+  position: absolute;
+  top: 120px;
+  right: 0;
 }
 
 .hero-profile img {
