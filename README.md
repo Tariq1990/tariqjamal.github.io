@@ -1,19 +1,24 @@
-﻿# Portfolio Website for GitHub Pages
+# Engr. Tariq Jamal - Portfolio Website
 
-## Files
-- `index.html`
-- `style.css`
-- `script.js`
-- `Tariq_Jamal_Resume.pdf`
+Professional portfolio website for **Engr. Tariq Jamal** — Technical Project Manager, PhD Scholar (AI & Data Science), and AI Agent Developer.
 
-## How to publish on GitHub Pages
-1. Create a new repository named `tariq1990.github.io`.
-2. Upload all files from this `portfolio-website` folder.
-3. Ensure `Tariq_Jamal_Resume.pdf` is in the repository root so the resume button works.
-4. In GitHub: `Settings -> Pages`.
-5. Source: `Deploy from a branch`, Branch: `main`, Folder: `/ (root)`.
-6. Wait about 1 minute, then open `https://tariq1990.github.io`.
+Hosted on GitHub Pages at: [https://tariq1990.github.io/](https://tariq1990.github.io/)
 
-## Optional
-- Add `CNAME` if you want a custom domain.
-- Add project screenshots in an `assets/` folder and reference them in `index.html`.
+## Repository Structure
+- `index.html` - Core semantic HTML5 structure with executive layout, project showcase, and certifications.
+- `style.css` - Responsive modern styling with glassmorphism, accent lighting, and mobile drawer navigation.
+- `script.js` - Interactive script for scroll reveal animations, active link tracking, and mobile navigation.
+- `tariq_jamal.jpeg` - Professional portrait photography.
+- `Engr. Tariq Jamal Resume.pdf` - Canonical latest Curriculum Vitae.
+- `Tariq_Jamal_Resume.pdf` - Mirrored resume file for backward-compatible links.
+
+## Deployment on GitHub Pages
+1. Push changes to the `main` branch:
+   ```bash
+   git add .
+   git commit -m "Update portfolio with latest CV, modern executive UI, and credential links"
+   git push origin main
+   ```
+2. In GitHub repository settings: **Settings -> Pages**.
+3. Source: `Deploy from a branch`, Branch: `main`, Folder: `/ (root)`.
+4. The site updates automatically at [https://tariq1990.github.io/](https://tariq1990.github.io/).
